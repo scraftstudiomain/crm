@@ -104,4 +104,4 @@ const config = {
   extensionsToTreatAsEsm: ['.ts', '.tsx'],
 }
 
-module.exports = config
+module.exports = config;
